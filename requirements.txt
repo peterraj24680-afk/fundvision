@@ -5,3 +5,4 @@ plotly
 mftool
 prophet
 requests
+deprecated
